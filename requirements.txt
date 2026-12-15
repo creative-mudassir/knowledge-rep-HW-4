@@ -1,0 +1,5 @@
+# Pinned to the v1 APIs used in the tutorial (pydantic-ai 2.x / mcp 2.x renamed things)
+pydantic-ai-slim[openai,anthropic,google,mcp]>=1.0,<2
+mcp>=1.10,<2
+rdflib>=7.0
+pyoxigraph>=0.4

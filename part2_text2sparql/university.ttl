@@ -1,0 +1,1542 @@
+@prefix ex: <http://example.org/univ#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+ex:Alexey_Egorov a ex:Professor ;
+    rdfs:label "Alexey Egorov"@en ;
+    ex:authorOf ex:Adaptive_Manifolds_for_Software_Testing,
+        ex:Interpretable_Representations_for_Game_Theory ;
+    ex:email "alexey.egorov@univ.example.org" ;
+    ex:hIndex 10 ;
+    ex:headOf ex:Department_of_Business_Informatics ;
+    ex:hireYear 2006 ;
+    ex:researchInterest ex:Information_Retrieval,
+        ex:Operations_Research ;
+    ex:supervises ex:Mikhail_Kozlov ;
+    ex:worksIn ex:Department_of_Business_Informatics .
+
+ex:Andrey_Sokolov a ex:SeniorLecturer ;
+    rdfs:label "Andrey Sokolov"@en ;
+    ex:deanOf ex:Faculty_of_Physics ;
+    ex:email "andrey.sokolov@univ.example.org" ;
+    ex:hIndex 4 ;
+    ex:hireYear 2018 ;
+    ex:researchInterest ex:Machine_Learning,
+        ex:Quantum_Computing ;
+    ex:teaches ex:Quantum_Computing_Basics ;
+    ex:worksIn ex:Department_of_Quantum_Physics .
+
+ex:Anna_Pavlova a ex:Professor ;
+    rdfs:label "Anna Pavlova"@en ;
+    ex:authorOf ex:Federated_Transformers_for_Operations_Research,
+        ex:Interpretable_Estimators_for_Knowledge_Graphs,
+        ex:Scalable_Representations_for_Operations_Research ;
+    ex:email "anna.pavlova@univ.example.org" ;
+    ex:hIndex 4 ;
+    ex:headOf ex:Department_of_Applied_Economics ;
+    ex:hireYear 2024 ;
+    ex:researchInterest ex:Financial_Mathematics,
+        ex:Game_Theory ;
+    ex:supervises ex:Anna_Belova ;
+    ex:teaches ex:Microeconomics ;
+    ex:worksIn ex:Department_of_Applied_Economics .
+
+ex:Anna_Smirnova a ex:SeniorLecturer ;
+    rdfs:label "Anna Smirnova"@en ;
+    ex:email "anna.smirnova@univ.example.org" ;
+    ex:hIndex 8 ;
+    ex:hireYear 2013 ;
+    ex:researchInterest ex:Machine_Learning ;
+    ex:worksIn ex:Department_of_Data_Analysis .
+
+ex:Artem_Orlov a ex:SeniorLecturer ;
+    rdfs:label "Artem Orlov"@en ;
+    ex:email "artem.orlov@univ.example.org" ;
+    ex:hIndex 2 ;
+    ex:hireYear 2018 ;
+    ex:researchInterest ex:Natural_Language_Processing ;
+    ex:teaches ex:Software_Architecture ;
+    ex:worksIn ex:Department_of_Theoretical_Computer_Science .
+
+ex:Daria_Bogdanova a ex:SeniorLecturer ;
+    rdfs:label "Daria Bogdanova"@en ;
+    ex:email "daria.bogdanova@univ.example.org" ;
+    ex:hIndex 6 ;
+    ex:hireYear 2000 ;
+    ex:researchInterest ex:Financial_Mathematics,
+        ex:Game_Theory ;
+    ex:teaches ex:Time_Series_Analysis ;
+    ex:worksIn ex:Department_of_Applied_Economics .
+
+ex:Daria_Kuznetsova a ex:Professor ;
+    rdfs:label "Daria Kuznetsova"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Topology,
+        ex:Adaptive_Retrieval_for_Software_Testing,
+        ex:Graph_Based_Embeddings_for_Machine_Learning,
+        ex:Neural_Equilibria_for_Operations_Research,
+        ex:Neural_Equilibria_for_Software_Testing,
+        ex:Sparse_Retrieval_for_Bioinformatics,
+        ex:Sparse_Segmentation_for_Quantum_Computing ;
+    ex:email "daria.kuznetsova@univ.example.org" ;
+    ex:hIndex 36 ;
+    ex:headOf ex:Department_of_Econometrics ;
+    ex:hireYear 2019 ;
+    ex:researchInterest ex:Financial_Mathematics,
+        ex:Game_Theory ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Daria_Pavlova a ex:Professor ;
+    rdfs:label "Daria Pavlova"@en ;
+    ex:authorOf ex:Adaptive_Equilibria_for_Information_Retrieval,
+        ex:Adaptive_Retrieval_for_Software_Testing,
+        ex:Efficient_Manifolds_for_Game_Theory,
+        ex:Graph_Based_Manifolds_for_Knowledge_Graphs,
+        ex:Probabilistic_Manifolds_for_Operations_Research,
+        ex:Probabilistic_Transformers_for_Knowledge_Graphs,
+        ex:Robust_Equilibria_for_Operations_Research,
+        ex:Sparse_Estimators_for_Computer_Vision ;
+    ex:email "daria.pavlova@univ.example.org" ;
+    ex:hIndex 9 ;
+    ex:headOf ex:Department_of_Quantum_Physics ;
+    ex:hireYear 2010 ;
+    ex:researchInterest ex:Quantum_Computing ;
+    ex:supervises ex:Ivan_Egorov ;
+    ex:teaches ex:Quantum_Computing_Basics ;
+    ex:worksIn ex:Department_of_Quantum_Physics .
+
+ex:Dmitry_Fedorov a ex:Professor ;
+    rdfs:label "Dmitry Fedorov"@en ;
+    ex:authorOf ex:Graph_Based_Embeddings_for_Machine_Learning,
+        ex:Graph_Based_Segmentation_for_Operations_Research,
+        ex:Graph_Based_Transformers_for_Game_Theory,
+        ex:Interpretable_Manifolds_for_Natural_Language_Processing,
+        ex:Neural_Equilibria_for_Software_Testing,
+        ex:Sparse_Manifolds_for_Machine_Learning ;
+    ex:deanOf ex:Faculty_of_Economic_Sciences ;
+    ex:email "dmitry.fedorov@univ.example.org" ;
+    ex:hIndex 37 ;
+    ex:hireYear 2005 ;
+    ex:researchInterest ex:Financial_Mathematics,
+        ex:Game_Theory ;
+    ex:teaches ex:Advanced_Econometrics ;
+    ex:worksIn ex:Department_of_Applied_Economics .
+
+ex:Dmitry_Sokolov a ex:Professor ;
+    rdfs:label "Dmitry Sokolov"@en ;
+    ex:authorOf ex:Federated_Transformers_for_Information_Retrieval,
+        ex:Probabilistic_Retrieval_for_Game_Theory,
+        ex:Robust_Qubits_for_Information_Retrieval,
+        ex:Sparse_Representations_for_Information_Retrieval ;
+    ex:deanOf ex:Faculty_of_Mathematics ;
+    ex:email "dmitry.sokolov@univ.example.org" ;
+    ex:hIndex 32 ;
+    ex:headOf ex:Department_of_Algebra ;
+    ex:hireYear 2019 ;
+    ex:researchInterest ex:Topology ;
+    ex:supervises ex:Andrey_Zaitsev,
+        ex:Olga_Pavlova ;
+    ex:worksIn ex:Department_of_Algebra .
+
+ex:Elena_Bogdanova a ex:AssociateProfessor ;
+    rdfs:label "Elena Bogdanova"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Quantum_Computing,
+        ex:Adaptive_Manifolds_for_Software_Testing,
+        ex:Graph_Based_Equilibria_for_Bioinformatics,
+        ex:Interpretable_Representations_for_Earth_Observation,
+        ex:Interpretable_Representations_for_Game_Theory,
+        ex:Neural_Manifolds_for_Operations_Research,
+        ex:Sparse_Estimators_for_Computer_Vision,
+        ex:Sparse_Qubits_for_Natural_Language_Processing,
+        ex:Sparse_Segmentation_for_Quantum_Computing ;
+    ex:email "elena.bogdanova@univ.example.org" ;
+    ex:hIndex 11 ;
+    ex:hireYear 2006 ;
+    ex:researchInterest ex:Information_Retrieval ;
+    ex:teaches ex:Deep_Learning ;
+    ex:worksIn ex:Department_of_Software_Engineering .
+
+ex:Elena_Golubeva a ex:AssociateProfessor ;
+    rdfs:label "Elena Golubeva"@en ;
+    ex:authorOf ex:Adaptive_Qubits_for_Game_Theory,
+        ex:Graph_Based_Retrieval_for_Information_Retrieval,
+        ex:Graph_Based_Segmentation_for_Game_Theory,
+        ex:Interpretable_Manifolds_for_Econometrics,
+        ex:Neural_Estimators_for_Computer_Vision,
+        ex:Robust_Qubits_for_Machine_Learning,
+        ex:Scalable_Segmentation_for_Natural_Language_Processing ;
+    ex:email "elena.golubeva@univ.example.org" ;
+    ex:hIndex 44 ;
+    ex:hireYear 2004 ;
+    ex:researchInterest ex:Information_Retrieval,
+        ex:Software_Testing ;
+    ex:supervises ex:Svetlana_Smirnova ;
+    ex:worksIn ex:Department_of_Theoretical_Computer_Science .
+
+ex:Elena_Titova a ex:SeniorLecturer ;
+    rdfs:label "Elena Titova"@en ;
+    ex:email "elena.titova@univ.example.org" ;
+    ex:hIndex 9 ;
+    ex:hireYear 1998 ;
+    ex:researchInterest ex:Econometrics,
+        ex:Game_Theory ;
+    ex:teaches ex:Behavioral_Economics,
+        ex:Microeconomics ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Irina_Belova a ex:Professor ;
+    rdfs:label "Irina Belova"@en ;
+    ex:authorOf ex:Adaptive_Retrieval_for_Algebraic_Geometry,
+        ex:Efficient_Equilibria_for_Natural_Language_Processing,
+        ex:Efficient_Qubits_for_Financial_Mathematics,
+        ex:Scalable_Representations_for_Operations_Research,
+        ex:Sparse_Representations_for_Computer_Vision,
+        ex:Sparse_Representations_for_Information_Retrieval ;
+    ex:deanOf ex:Faculty_of_Management ;
+    ex:email "irina.belova@univ.example.org" ;
+    ex:hIndex 36 ;
+    ex:hireYear 2012 ;
+    ex:researchInterest ex:Information_Retrieval,
+        ex:Operations_Research ;
+    ex:supervises ex:Daria_Lebedeva ;
+    ex:teaches ex:Business_Process_Modelling,
+        ex:Data_Driven_Management ;
+    ex:worksIn ex:Department_of_Business_Informatics .
+
+ex:Ivan_Fedorov a ex:Professor ;
+    rdfs:label "Ivan Fedorov"@en ;
+    ex:authorOf ex:Federated_Equilibria_for_Information_Retrieval,
+        ex:Graph_Based_Segmentation_for_Game_Theory,
+        ex:Interpretable_Sheaves_for_Software_Testing,
+        ex:Neural_Equilibria_for_Topology,
+        ex:Robust_Equilibria_for_Operations_Research,
+        ex:Robust_Qubits_for_Natural_Language_Processing,
+        ex:Robust_Segmentation_for_Machine_Learning ;
+    ex:email "ivan.fedorov@univ.example.org" ;
+    ex:hIndex 16 ;
+    ex:headOf ex:Department_of_Big_Data_and_Information_Retrieval ;
+    ex:hireYear 2005 ;
+    ex:researchInterest ex:Software_Testing ;
+    ex:supervises ex:Ivan_Zaitsev,
+        ex:Natalia_Titova ;
+    ex:worksIn ex:Department_of_Big_Data_and_Information_Retrieval .
+
+ex:Ivan_Vinogradov a ex:Professor ;
+    rdfs:label "Ivan Vinogradov"@en ;
+    ex:authorOf ex:Efficient_Manifolds_for_Game_Theory,
+        ex:Federated_Sheaves_for_Earth_Observation,
+        ex:Graph_Based_Manifolds_for_Knowledge_Graphs,
+        ex:Interpretable_Embeddings_for_Algebraic_Geometry,
+        ex:Neural_Estimators_for_Computer_Vision,
+        ex:Neural_Retrieval_for_Econometrics,
+        ex:Neural_Segmentation_for_Quantum_Computing,
+        ex:Probabilistic_Transformers_for_Software_Testing ;
+    ex:email "ivan.vinogradov@univ.example.org" ;
+    ex:hIndex 31 ;
+    ex:headOf ex:Department_of_Data_Analysis ;
+    ex:hireYear 2006 ;
+    ex:researchInterest ex:Bioinformatics,
+        ex:Computer_Vision ;
+    ex:supervises ex:Kirill_Morozov ;
+    ex:teaches ex:Machine_Learning_Fundamentals,
+        ex:Statistical_Learning ;
+    ex:worksIn ex:Department_of_Data_Analysis .
+
+ex:Kirill_Vinogradov a ex:AssociateProfessor ;
+    rdfs:label "Kirill Vinogradov"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Knowledge_Graphs,
+        ex:Adaptive_Qubits_for_Algebraic_Geometry,
+        ex:Adaptive_Retrieval_for_Algebraic_Geometry,
+        ex:Efficient_Equilibria_for_Natural_Language_Processing,
+        ex:Efficient_Estimators_for_Algebraic_Geometry,
+        ex:Efficient_Manifolds_for_Game_Theory,
+        ex:Graph_Based_Qubits_for_Natural_Language_Processing,
+        ex:Probabilistic_Representations_for_Machine_Learning,
+        ex:Sparse_Embeddings_for_Econometrics ;
+    ex:email "kirill.vinogradov@univ.example.org" ;
+    ex:hIndex 10 ;
+    ex:hireYear 2005 ;
+    ex:researchInterest ex:Econometrics,
+        ex:Financial_Mathematics ;
+    ex:teaches ex:Time_Series_Analysis ;
+    ex:worksIn ex:Department_of_Applied_Economics .
+
+ex:Kirill_Zaitsev a ex:Professor ;
+    rdfs:label "Kirill Zaitsev"@en ;
+    ex:authorOf ex:Interpretable_Sheaves_for_Software_Testing,
+        ex:Scalable_Segmentation_for_Econometrics ;
+    ex:email "kirill.zaitsev@univ.example.org" ;
+    ex:hIndex 33 ;
+    ex:hireYear 2018 ;
+    ex:researchInterest ex:Financial_Mathematics,
+        ex:Game_Theory ;
+    ex:worksIn ex:Department_of_Applied_Economics .
+
+ex:Maria_Belova a ex:AssociateProfessor ;
+    rdfs:label "Maria Belova"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Bioinformatics,
+        ex:Adaptive_Manifolds_for_Quantum_Computing,
+        ex:Adaptive_Representations_for_Machine_Learning,
+        ex:Adaptive_Retrieval_for_Algebraic_Geometry,
+        ex:Efficient_Estimators_for_Financial_Mathematics,
+        ex:Efficient_Transformers_for_Knowledge_Graphs,
+        ex:Graph_Based_Retrieval_for_Information_Retrieval,
+        ex:Interpretable_Manifolds_for_Natural_Language_Processing,
+        ex:Robust_Qubits_for_Information_Retrieval,
+        ex:Scalable_Representations_for_Operations_Research ;
+    ex:email "maria.belova@univ.example.org" ;
+    ex:hIndex 31 ;
+    ex:hireYear 2003 ;
+    ex:researchInterest ex:Financial_Mathematics ;
+    ex:supervises ex:Anna_Novikova ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Maria_Golubeva a ex:AssociateProfessor ;
+    rdfs:label "Maria Golubeva"@en ;
+    ex:authorOf ex:Graph_Based_Manifolds_for_Earth_Observation,
+        ex:Neural_Equilibria_for_Software_Testing,
+        ex:Sparse_Representations_for_Computer_Vision ;
+    ex:email "maria.golubeva@univ.example.org" ;
+    ex:hIndex 5 ;
+    ex:hireYear 2005 ;
+    ex:researchInterest ex:Financial_Mathematics ;
+    ex:supervises ex:Irina_Titova ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Maria_Kuznetsova a ex:SeniorLecturer ;
+    rdfs:label "Maria Kuznetsova"@en ;
+    ex:email "maria.kuznetsova@univ.example.org" ;
+    ex:hIndex 2 ;
+    ex:hireYear 2015 ;
+    ex:researchInterest ex:Information_Retrieval,
+        ex:Operations_Research ;
+    ex:teaches ex:Business_Process_Modelling,
+        ex:Data_Driven_Management ;
+    ex:worksIn ex:Department_of_Business_Informatics .
+
+ex:Maria_Titova a ex:Professor ;
+    rdfs:label "Maria Titova"@en ;
+    ex:authorOf ex:Adaptive_Equilibria_for_Software_Testing,
+        ex:Neural_Retrieval_for_Econometrics,
+        ex:Neural_Segmentation_for_Quantum_Computing,
+        ex:Robust_Qubits_for_Natural_Language_Processing,
+        ex:Sparse_Estimators_for_Bioinformatics,
+        ex:Sparse_Retrieval_for_Bioinformatics ;
+    ex:email "maria.titova@univ.example.org" ;
+    ex:hIndex 29 ;
+    ex:hireYear 2016 ;
+    ex:researchInterest ex:Machine_Learning ;
+    ex:worksIn ex:Department_of_Big_Data_and_Information_Retrieval .
+
+ex:Mikhail_Egorov a ex:AssociateProfessor ;
+    rdfs:label "Mikhail Egorov"@en ;
+    ex:authorOf ex:Graph_Based_Transformers_for_Game_Theory,
+        ex:Probabilistic_Transformers_for_Knowledge_Graphs,
+        ex:Robust_Equilibria_for_Financial_Mathematics ;
+    ex:email "mikhail.egorov@univ.example.org" ;
+    ex:hIndex 17 ;
+    ex:hireYear 2001 ;
+    ex:researchInterest ex:Algebraic_Geometry ;
+    ex:supervises ex:Artem_Egorov ;
+    ex:teaches ex:Linear_Algebra,
+        ex:Probability_Theory ;
+    ex:worksIn ex:Department_of_Algebra .
+
+ex:Mikhail_Sokolov a ex:Professor ;
+    rdfs:label "Mikhail Sokolov"@en ;
+    ex:authorOf ex:Efficient_Transformers_for_Knowledge_Graphs,
+        ex:Interpretable_Representations_for_Earth_Observation,
+        ex:Neural_Equilibria_for_Computer_Vision,
+        ex:Neural_Estimators_for_Computer_Vision,
+        ex:Robust_Sheaves_for_Natural_Language_Processing,
+        ex:Sparse_Estimators_for_Bioinformatics,
+        ex:Sparse_Qubits_for_Natural_Language_Processing,
+        ex:Sparse_Transformers_for_Natural_Language_Processing ;
+    ex:email "mikhail.sokolov@univ.example.org" ;
+    ex:hIndex 13 ;
+    ex:headOf ex:Department_of_Applied_Mathematics ;
+    ex:hireYear 2011 ;
+    ex:researchInterest ex:Computer_Vision,
+        ex:Machine_Learning ;
+    ex:teaches ex:Optimization_Methods ;
+    ex:worksIn ex:Department_of_Applied_Mathematics .
+
+ex:Mikhail_Vinogradov a ex:AssociateProfessor ;
+    rdfs:label "Mikhail Vinogradov"@en ;
+    ex:authorOf ex:Adaptive_Manifolds_for_Quantum_Computing,
+        ex:Federated_Equilibria_for_Information_Retrieval,
+        ex:Federated_Representations_for_Computer_Vision,
+        ex:Interpretable_Manifolds_for_Econometrics,
+        ex:Probabilistic_Manifolds_for_Operations_Research,
+        ex:Probabilistic_Retrieval_for_Financial_Mathematics,
+        ex:Sparse_Representations_for_Computer_Vision ;
+    ex:email "mikhail.vinogradov@univ.example.org" ;
+    ex:hIndex 37 ;
+    ex:hireYear 2018 ;
+    ex:researchInterest ex:Software_Testing ;
+    ex:teaches ex:Introduction_to_Programming,
+        ex:Software_Architecture ;
+    ex:worksIn ex:Department_of_Theoretical_Computer_Science .
+
+ex:Natalia_Golubeva a ex:AssociateProfessor ;
+    rdfs:label "Natalia Golubeva"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Algebraic_Geometry,
+        ex:Efficient_Equilibria_for_Natural_Language_Processing,
+        ex:Federated_Representations_for_Computer_Vision,
+        ex:Probabilistic_Transformers_for_Algebraic_Geometry,
+        ex:Probabilistic_Transformers_for_Software_Testing,
+        ex:Scalable_Transformers_for_Earth_Observation,
+        ex:Sparse_Embeddings_for_Econometrics ;
+    ex:email "natalia.golubeva@univ.example.org" ;
+    ex:hIndex 31 ;
+    ex:hireYear 2011 ;
+    ex:researchInterest ex:Game_Theory ;
+    ex:teaches ex:Algebraic_Topology,
+        ex:Calculus,
+        ex:Linear_Algebra ;
+    ex:worksIn ex:Department_of_Geometry_and_Topology .
+
+ex:Natalia_Pavlova a ex:Professor ;
+    rdfs:label "Natalia Pavlova"@en ;
+    ex:authorOf ex:Adaptive_Equilibria_for_Information_Retrieval,
+        ex:Adaptive_Estimators_for_Algebraic_Geometry,
+        ex:Efficient_Equilibria_for_Financial_Mathematics,
+        ex:Efficient_Qubits_for_Machine_Learning,
+        ex:Federated_Sheaves_for_Earth_Observation,
+        ex:Graph_Based_Manifolds_for_Knowledge_Graphs,
+        ex:Interpretable_Embeddings_for_Algebraic_Geometry,
+        ex:Interpretable_Manifolds_for_Natural_Language_Processing,
+        ex:Neural_Equilibria_for_Topology ;
+    ex:email "natalia.pavlova@univ.example.org" ;
+    ex:hIndex 39 ;
+    ex:headOf ex:Department_of_Software_Engineering ;
+    ex:hireYear 2012 ;
+    ex:researchInterest ex:Information_Retrieval,
+        ex:Machine_Learning ;
+    ex:teaches ex:Algorithms_and_Data_Structures ;
+    ex:worksIn ex:Department_of_Software_Engineering .
+
+ex:Nikolay_Egorov a ex:Professor ;
+    rdfs:label "Nikolay Egorov"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Bioinformatics,
+        ex:Efficient_Estimators_for_Quantum_Computing,
+        ex:Graph_Based_Segmentation_for_Game_Theory,
+        ex:Interpretable_Estimators_for_Knowledge_Graphs,
+        ex:Neural_Equilibria_for_Topology,
+        ex:Robust_Qubits_for_Information_Retrieval,
+        ex:Sparse_Estimators_for_Computer_Vision ;
+    ex:email "nikolay.egorov@univ.example.org" ;
+    ex:hIndex 8 ;
+    ex:hireYear 2014 ;
+    ex:researchInterest ex:Econometrics,
+        ex:Financial_Mathematics ;
+    ex:teaches ex:Advanced_Econometrics,
+        ex:Behavioral_Economics ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Olga_Kuznetsova a ex:Professor ;
+    rdfs:label "Olga Kuznetsova"@en ;
+    ex:authorOf ex:Efficient_Transformers_for_Knowledge_Graphs,
+        ex:Probabilistic_Retrieval_for_Financial_Mathematics,
+        ex:Probabilistic_Transformers_for_Knowledge_Graphs,
+        ex:Robust_Transformers_for_Econometrics,
+        ex:Sparse_Manifolds_for_Machine_Learning ;
+    ex:email "olga.kuznetsova@univ.example.org" ;
+    ex:hIndex 19 ;
+    ex:headOf ex:Department_of_Theoretical_Computer_Science ;
+    ex:hireYear 2010 ;
+    ex:researchInterest ex:Knowledge_Graphs,
+        ex:Software_Testing ;
+    ex:teaches ex:Natural_Language_Processing ;
+    ex:worksIn ex:Department_of_Theoretical_Computer_Science .
+
+ex:Olga_Lebedeva a ex:AssociateProfessor ;
+    rdfs:label "Olga Lebedeva"@en ;
+    ex:authorOf ex:Adaptive_Manifolds_for_Software_Testing,
+        ex:Federated_Sheaves_for_Earth_Observation,
+        ex:Probabilistic_Transformers_for_Software_Testing,
+        ex:Robust_Transformers_for_Econometrics,
+        ex:Scalable_Segmentation_for_Econometrics,
+        ex:Scalable_Segmentation_for_Natural_Language_Processing ;
+    ex:deanOf ex:Faculty_of_Informatics_and_Applied_Mathematics ;
+    ex:email "olga.lebedeva@univ.example.org" ;
+    ex:hIndex 32 ;
+    ex:hireYear 2013 ;
+    ex:researchInterest ex:Computer_Vision ;
+    ex:worksIn ex:Department_of_Applied_Mathematics .
+
+ex:Olga_Novikova a ex:AssociateProfessor ;
+    rdfs:label "Olga Novikova"@en ;
+    ex:authorOf ex:Adaptive_Retrieval_for_Software_Testing,
+        ex:Efficient_Estimators_for_Algebraic_Geometry,
+        ex:Federated_Retrieval_for_Econometrics,
+        ex:Robust_Qubits_for_Machine_Learning ;
+    ex:email "olga.novikova@univ.example.org" ;
+    ex:hIndex 8 ;
+    ex:hireYear 2004 ;
+    ex:researchInterest ex:Game_Theory ;
+    ex:worksIn ex:Department_of_Geometry_and_Topology .
+
+ex:Pavel_Fedorov a ex:Professor ;
+    rdfs:label "Pavel Fedorov"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Knowledge_Graphs,
+        ex:Adaptive_Manifolds_for_Quantum_Computing,
+        ex:Adaptive_Qubits_for_Game_Theory,
+        ex:Efficient_Qubits_for_Machine_Learning,
+        ex:Federated_Transformers_for_Operations_Research,
+        ex:Graph_Based_Equilibria_for_Bioinformatics,
+        ex:Interpretable_Representations_for_Game_Theory,
+        ex:Interpretable_Sheaves_for_Software_Testing,
+        ex:Neural_Manifolds_for_Operations_Research,
+        ex:Probabilistic_Retrieval_for_Game_Theory,
+        ex:Probabilistic_Transformers_for_Information_Retrieval,
+        ex:Sparse_Segmentation_for_Quantum_Computing ;
+    ex:email "pavel.fedorov@univ.example.org" ;
+    ex:hIndex 22 ;
+    ex:hireYear 2019 ;
+    ex:researchInterest ex:Machine_Learning ;
+    ex:supervises ex:Irina_Bogdanova,
+        ex:Tatiana_Bogdanova ;
+    ex:teaches ex:Quantum_Mechanics ;
+    ex:worksIn ex:Department_of_Quantum_Physics .
+
+ex:Pavel_Volkov a ex:SeniorLecturer ;
+    rdfs:label "Pavel Volkov"@en ;
+    ex:email "pavel.volkov@univ.example.org" ;
+    ex:hIndex 3 ;
+    ex:hireYear 2015 ;
+    ex:researchInterest ex:Algebraic_Geometry ;
+    ex:teaches ex:Algebraic_Topology ;
+    ex:worksIn ex:Department_of_Algebra .
+
+ex:Sergey_Egorov a ex:Professor ;
+    rdfs:label "Sergey Egorov"@en ;
+    ex:authorOf ex:Federated_Embeddings_for_Financial_Mathematics,
+        ex:Federated_Equilibria_for_Natural_Language_Processing,
+        ex:Interpretable_Estimators_for_Knowledge_Graphs,
+        ex:Robust_Embeddings_for_Operations_Research,
+        ex:Robust_Equilibria_for_Financial_Mathematics,
+        ex:Robust_Qubits_for_Natural_Language_Processing ;
+    ex:email "sergey.egorov@univ.example.org" ;
+    ex:hIndex 19 ;
+    ex:headOf ex:Department_of_Geometry_and_Topology ;
+    ex:hireYear 2005 ;
+    ex:researchInterest ex:Algebraic_Geometry,
+        ex:Game_Theory ;
+    ex:worksIn ex:Department_of_Geometry_and_Topology .
+
+ex:Sergey_Kozlov a ex:SeniorLecturer ;
+    rdfs:label "Sergey Kozlov"@en ;
+    ex:email "sergey.kozlov@univ.example.org" ;
+    ex:hIndex 0 ;
+    ex:hireYear 2001 ;
+    ex:researchInterest ex:Machine_Learning ;
+    ex:worksIn ex:Department_of_Applied_Mathematics .
+
+ex:Sergey_Morozov a ex:Professor ;
+    rdfs:label "Sergey Morozov"@en ;
+    ex:authorOf ex:Efficient_Estimators_for_Algebraic_Geometry,
+        ex:Robust_Retrieval_for_Computer_Vision,
+        ex:Robust_Segmentation_for_Machine_Learning,
+        ex:Scalable_Qubits_for_Financial_Mathematics,
+        ex:Scalable_Transformers_for_Earth_Observation ;
+    ex:deanOf ex:Faculty_of_Computer_Science ;
+    ex:email "sergey.morozov@univ.example.org" ;
+    ex:hIndex 40 ;
+    ex:hireYear 2014 ;
+    ex:researchInterest ex:Earth_Observation ;
+    ex:supervises ex:Artem_Fedorov ;
+    ex:teaches ex:Knowledge_Graphs_and_Semantic_Web ;
+    ex:worksIn ex:Department_of_Big_Data_and_Information_Retrieval .
+
+ex:Sergey_Vinogradov a ex:Professor ;
+    rdfs:label "Sergey Vinogradov"@en ;
+    ex:authorOf ex:Efficient_Transformers_for_Topology,
+        ex:Neural_Segmentation_for_Quantum_Computing,
+        ex:Neural_Transformers_for_Earth_Observation,
+        ex:Robust_Transformers_for_Econometrics ;
+    ex:email "sergey.vinogradov@univ.example.org" ;
+    ex:hIndex 24 ;
+    ex:hireYear 2009 ;
+    ex:researchInterest ex:Information_Retrieval,
+        ex:Machine_Learning ;
+    ex:worksIn ex:Department_of_Software_Engineering .
+
+ex:Svetlana_Novikova a ex:Professor ;
+    rdfs:label "Svetlana Novikova"@en ;
+    ex:authorOf ex:Adaptive_Estimators_for_Knowledge_Graphs,
+        ex:Efficient_Equilibria_for_Financial_Mathematics,
+        ex:Efficient_Estimators_for_Financial_Mathematics,
+        ex:Federated_Equilibria_for_Natural_Language_Processing,
+        ex:Sparse_Representations_for_Information_Retrieval ;
+    ex:email "svetlana.novikova@univ.example.org" ;
+    ex:hIndex 20 ;
+    ex:hireYear 2004 ;
+    ex:researchInterest ex:Machine_Learning ;
+    ex:supervises ex:Anna_Kuznetsova ;
+    ex:teaches ex:Bioinformatics_Algorithms,
+        ex:Machine_Learning_Fundamentals ;
+    ex:worksIn ex:Department_of_Data_Analysis .
+
+ex:Tatiana_Golubeva a ex:SeniorLecturer ;
+    rdfs:label "Tatiana Golubeva"@en ;
+    ex:email "tatiana.golubeva@univ.example.org" ;
+    ex:hIndex 11 ;
+    ex:hireYear 2004 ;
+    ex:researchInterest ex:Machine_Learning ;
+    ex:teaches ex:Algorithms_and_Data_Structures,
+        ex:Computer_Vision ;
+    ex:worksIn ex:Department_of_Software_Engineering .
+
+ex:authorOf a owl:ObjectProperty .
+
+ex:citations a owl:DatatypeProperty .
+
+ex:city a owl:DatatypeProperty .
+
+ex:credits a owl:DatatypeProperty .
+
+ex:deanOf a owl:ObjectProperty .
+
+ex:email a owl:DatatypeProperty .
+
+ex:hIndex a owl:DatatypeProperty .
+
+ex:headOf a owl:ObjectProperty .
+
+ex:hireYear a owl:DatatypeProperty .
+
+ex:level a owl:DatatypeProperty .
+
+ex:locatedIn a owl:ObjectProperty .
+
+ex:offeredBy a owl:ObjectProperty .
+
+ex:partOf a owl:ObjectProperty .
+
+ex:researchInterest a owl:ObjectProperty .
+
+ex:supervises a owl:ObjectProperty .
+
+ex:teaches a owl:ObjectProperty .
+
+ex:venue a owl:DatatypeProperty .
+
+ex:worksIn a owl:ObjectProperty .
+
+ex:year a owl:DatatypeProperty .
+
+ex:Adaptive_Equilibria_for_Software_Testing a ex:Publication ;
+    rdfs:label "Adaptive Equilibria for Software Testing"@en ;
+    ex:citations 71 ;
+    ex:venue "ICML" ;
+    ex:year 2021 .
+
+ex:Adaptive_Estimators_for_Quantum_Computing a ex:Publication ;
+    rdfs:label "Adaptive Estimators for Quantum Computing"@en ;
+    ex:citations 27 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2025 .
+
+ex:Adaptive_Estimators_for_Topology a ex:Publication ;
+    rdfs:label "Adaptive Estimators for Topology"@en ;
+    ex:citations 369 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2022 .
+
+ex:Adaptive_Qubits_for_Algebraic_Geometry a ex:Publication ;
+    rdfs:label "Adaptive Qubits for Algebraic Geometry"@en ;
+    ex:citations 150 ;
+    ex:venue "ICML" ;
+    ex:year 2015 .
+
+ex:Adaptive_Representations_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Adaptive Representations for Machine Learning"@en ;
+    ex:citations 167 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2019 .
+
+ex:Andrey_Zaitsev a ex:PhDStudent ;
+    rdfs:label "Andrey Zaitsev"@en ;
+    ex:hireYear 2021 ;
+    ex:worksIn ex:Department_of_Algebra .
+
+ex:Anna_Belova a ex:PhDStudent ;
+    rdfs:label "Anna Belova"@en ;
+    ex:hireYear 2021 ;
+    ex:worksIn ex:Department_of_Applied_Economics .
+
+ex:Anna_Kuznetsova a ex:PhDStudent ;
+    rdfs:label "Anna Kuznetsova"@en ;
+    ex:hireYear 2023 ;
+    ex:worksIn ex:Department_of_Data_Analysis .
+
+ex:Anna_Novikova a ex:PhDStudent ;
+    rdfs:label "Anna Novikova"@en ;
+    ex:hireYear 2020 ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Artem_Egorov a ex:PhDStudent ;
+    rdfs:label "Artem Egorov"@en ;
+    ex:hireYear 2022 ;
+    ex:worksIn ex:Department_of_Algebra .
+
+ex:Artem_Fedorov a ex:PhDStudent ;
+    rdfs:label "Artem Fedorov"@en ;
+    ex:hireYear 2020 ;
+    ex:worksIn ex:Department_of_Big_Data_and_Information_Retrieval .
+
+ex:Bioinformatics a ex:ResearchArea ;
+    rdfs:label "Bioinformatics"@en .
+
+ex:Bioinformatics_Algorithms a ex:Course ;
+    rdfs:label "Bioinformatics Algorithms"@en ;
+    ex:credits 8 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Informatics_and_Applied_Mathematics .
+
+ex:Calculus a ex:Course ;
+    rdfs:label "Calculus"@en ;
+    ex:credits 6 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Mathematics .
+
+ex:Daria_Lebedeva a ex:PhDStudent ;
+    rdfs:label "Daria Lebedeva"@en ;
+    ex:hireYear 2023 ;
+    ex:worksIn ex:Department_of_Business_Informatics .
+
+ex:Deep_Learning a ex:Course ;
+    rdfs:label "Deep Learning"@en ;
+    ex:credits 4 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Earth_Observation a ex:ResearchArea ;
+    rdfs:label "Earth Observation"@en .
+
+ex:Efficient_Estimators_for_Quantum_Computing a ex:Publication ;
+    rdfs:label "Efficient Estimators for Quantum Computing"@en ;
+    ex:citations 349 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2021 .
+
+ex:Efficient_Qubits_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Efficient Qubits for Financial Mathematics"@en ;
+    ex:citations 273 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2017 .
+
+ex:Efficient_Transformers_for_Topology a ex:Publication ;
+    rdfs:label "Efficient Transformers for Topology"@en ;
+    ex:citations 349 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2021 .
+
+ex:Federated_Embeddings_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Federated Embeddings for Financial Mathematics"@en ;
+    ex:citations 146 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2024 .
+
+ex:Federated_Retrieval_for_Econometrics a ex:Publication ;
+    rdfs:label "Federated Retrieval for Econometrics"@en ;
+    ex:citations 331 ;
+    ex:venue "ISWC" ;
+    ex:year 2024 .
+
+ex:Federated_Transformers_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Federated Transformers for Information Retrieval"@en ;
+    ex:citations 282 ;
+    ex:venue "CVPR" ;
+    ex:year 2017 .
+
+ex:Graph_Based_Manifolds_for_Earth_Observation a ex:Publication ;
+    rdfs:label "Graph-Based Manifolds for Earth Observation"@en ;
+    ex:citations 284 ;
+    ex:venue "CVPR" ;
+    ex:year 2024 .
+
+ex:Graph_Based_Qubits_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Graph-Based Qubits for Natural Language Processing"@en ;
+    ex:citations 275 ;
+    ex:venue "ISWC" ;
+    ex:year 2016 .
+
+ex:Graph_Based_Segmentation_for_Operations_Research a ex:Publication ;
+    rdfs:label "Graph-Based Segmentation for Operations Research"@en ;
+    ex:citations 400 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2016 .
+
+ex:Introduction_to_Programming a ex:Course ;
+    rdfs:label "Introduction to Programming"@en ;
+    ex:credits 3 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Irina_Bogdanova a ex:PhDStudent ;
+    rdfs:label "Irina Bogdanova"@en ;
+    ex:hireYear 2019 ;
+    ex:worksIn ex:Department_of_Quantum_Physics .
+
+ex:Irina_Titova a ex:PhDStudent ;
+    rdfs:label "Irina Titova"@en ;
+    ex:hireYear 2025 ;
+    ex:worksIn ex:Department_of_Econometrics .
+
+ex:Ivan_Egorov a ex:PhDStudent ;
+    rdfs:label "Ivan Egorov"@en ;
+    ex:hireYear 2025 ;
+    ex:worksIn ex:Department_of_Quantum_Physics .
+
+ex:Ivan_Zaitsev a ex:PhDStudent ;
+    rdfs:label "Ivan Zaitsev"@en ;
+    ex:hireYear 2025 ;
+    ex:worksIn ex:Department_of_Big_Data_and_Information_Retrieval .
+
+ex:Kirill_Morozov a ex:PhDStudent ;
+    rdfs:label "Kirill Morozov"@en ;
+    ex:hireYear 2021 ;
+    ex:worksIn ex:Department_of_Data_Analysis .
+
+ex:Knowledge_Graphs a ex:ResearchArea ;
+    rdfs:label "Knowledge Graphs"@en .
+
+ex:Knowledge_Graphs_and_Semantic_Web a ex:Course ;
+    rdfs:label "Knowledge Graphs and Semantic Web"@en ;
+    ex:credits 4 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Mikhail_Kozlov a ex:PhDStudent ;
+    rdfs:label "Mikhail Kozlov"@en ;
+    ex:hireYear 2022 ;
+    ex:worksIn ex:Department_of_Business_Informatics .
+
+ex:Natalia_Titova a ex:PhDStudent ;
+    rdfs:label "Natalia Titova"@en ;
+    ex:hireYear 2019 ;
+    ex:worksIn ex:Department_of_Big_Data_and_Information_Retrieval .
+
+ex:Neural_Equilibria_for_Computer_Vision a ex:Publication ;
+    rdfs:label "Neural Equilibria for Computer Vision"@en ;
+    ex:citations 154 ;
+    ex:venue "ACL" ;
+    ex:year 2020 .
+
+ex:Neural_Equilibria_for_Operations_Research a ex:Publication ;
+    rdfs:label "Neural Equilibria for Operations Research"@en ;
+    ex:citations 338 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2025 .
+
+ex:Neural_Transformers_for_Earth_Observation a ex:Publication ;
+    rdfs:label "Neural Transformers for Earth Observation"@en ;
+    ex:citations 80 ;
+    ex:venue "ICML" ;
+    ex:year 2025 .
+
+ex:Nizhny_Novgorod_Campus a ex:Campus ;
+    rdfs:label "Nizhny Novgorod Campus"@en ;
+    ex:city "Nizhny Novgorod" .
+
+ex:Olga_Pavlova a ex:PhDStudent ;
+    rdfs:label "Olga Pavlova"@en ;
+    ex:hireYear 2019 ;
+    ex:worksIn ex:Department_of_Algebra .
+
+ex:Optimization_Methods a ex:Course ;
+    rdfs:label "Optimization Methods"@en ;
+    ex:credits 4 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Informatics_and_Applied_Mathematics .
+
+ex:Perm_Campus a ex:Campus ;
+    rdfs:label "Perm Campus"@en ;
+    ex:city "Perm" .
+
+ex:Probabilistic_Representations_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Probabilistic Representations for Machine Learning"@en ;
+    ex:citations 58 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2019 .
+
+ex:Probabilistic_Transformers_for_Algebraic_Geometry a ex:Publication ;
+    rdfs:label "Probabilistic Transformers for Algebraic Geometry"@en ;
+    ex:citations 185 ;
+    ex:venue "ISWC" ;
+    ex:year 2022 .
+
+ex:Probabilistic_Transformers_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Probabilistic Transformers for Information Retrieval"@en ;
+    ex:citations 196 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2018 .
+
+ex:Probability_Theory a ex:Course ;
+    rdfs:label "Probability Theory"@en ;
+    ex:credits 4 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Mathematics .
+
+ex:Quantum_Mechanics a ex:Course ;
+    rdfs:label "Quantum Mechanics"@en ;
+    ex:credits 6 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Physics .
+
+ex:Robust_Embeddings_for_Operations_Research a ex:Publication ;
+    rdfs:label "Robust Embeddings for Operations Research"@en ;
+    ex:citations 102 ;
+    ex:venue "ISWC" ;
+    ex:year 2015 .
+
+ex:Robust_Retrieval_for_Computer_Vision a ex:Publication ;
+    rdfs:label "Robust Retrieval for Computer Vision"@en ;
+    ex:citations 136 ;
+    ex:venue "ACL" ;
+    ex:year 2025 .
+
+ex:Robust_Sheaves_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Robust Sheaves for Natural Language Processing"@en ;
+    ex:citations 227 ;
+    ex:venue "ICML" ;
+    ex:year 2025 .
+
+ex:Saint_Petersburg_Campus a ex:Campus ;
+    rdfs:label "Saint Petersburg Campus"@en ;
+    ex:city "Saint Petersburg" .
+
+ex:Scalable_Qubits_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Scalable Qubits for Financial Mathematics"@en ;
+    ex:citations 279 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2019 .
+
+ex:Sparse_Transformers_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Sparse Transformers for Natural Language Processing"@en ;
+    ex:citations 124 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2024 .
+
+ex:Statistical_Learning a ex:Course ;
+    rdfs:label "Statistical Learning"@en ;
+    ex:credits 3 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Informatics_and_Applied_Mathematics .
+
+ex:Svetlana_Smirnova a ex:PhDStudent ;
+    rdfs:label "Svetlana Smirnova"@en ;
+    ex:hireYear 2025 ;
+    ex:worksIn ex:Department_of_Theoretical_Computer_Science .
+
+ex:Tatiana_Bogdanova a ex:PhDStudent ;
+    rdfs:label "Tatiana Bogdanova"@en ;
+    ex:hireYear 2021 ;
+    ex:worksIn ex:Department_of_Quantum_Physics .
+
+ex:Topology a ex:ResearchArea ;
+    rdfs:label "Topology"@en .
+
+ex:Adaptive_Equilibria_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Adaptive Equilibria for Information Retrieval"@en ;
+    ex:citations 305 ;
+    ex:venue "IEEE Access" ;
+    ex:year 2024 .
+
+ex:Adaptive_Estimators_for_Algebraic_Geometry a ex:Publication ;
+    rdfs:label "Adaptive Estimators for Algebraic Geometry"@en ;
+    ex:citations 170 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2020 .
+
+ex:Adaptive_Estimators_for_Bioinformatics a ex:Publication ;
+    rdfs:label "Adaptive Estimators for Bioinformatics"@en ;
+    ex:citations 145 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2015 .
+
+ex:Adaptive_Qubits_for_Game_Theory a ex:Publication ;
+    rdfs:label "Adaptive Qubits for Game Theory"@en ;
+    ex:citations 137 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2026 .
+
+ex:Advanced_Econometrics a ex:Course ;
+    rdfs:label "Advanced Econometrics"@en ;
+    ex:credits 3 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Economic_Sciences .
+
+ex:Algebraic_Topology a ex:Course ;
+    rdfs:label "Algebraic Topology"@en ;
+    ex:credits 4 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Mathematics .
+
+ex:Algorithms_and_Data_Structures a ex:Course ;
+    rdfs:label "Algorithms and Data Structures"@en ;
+    ex:credits 6 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Behavioral_Economics a ex:Course ;
+    rdfs:label "Behavioral Economics"@en ;
+    ex:credits 6 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Economic_Sciences .
+
+ex:Business_Process_Modelling a ex:Course ;
+    rdfs:label "Business Process Modelling"@en ;
+    ex:credits 4 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Management .
+
+ex:Data_Driven_Management a ex:Course ;
+    rdfs:label "Data-Driven Management"@en ;
+    ex:credits 6 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Management .
+
+ex:Efficient_Equilibria_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Efficient Equilibria for Financial Mathematics"@en ;
+    ex:citations 382 ;
+    ex:venue "CVPR" ;
+    ex:year 2022 .
+
+ex:Efficient_Estimators_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Efficient Estimators for Financial Mathematics"@en ;
+    ex:citations 20 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2025 .
+
+ex:Efficient_Qubits_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Efficient Qubits for Machine Learning"@en ;
+    ex:citations 302 ;
+    ex:venue "IEEE Access" ;
+    ex:year 2017 .
+
+ex:Federated_Equilibria_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Federated Equilibria for Information Retrieval"@en ;
+    ex:citations 337 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2019 .
+
+ex:Federated_Equilibria_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Federated Equilibria for Natural Language Processing"@en ;
+    ex:citations 285 ;
+    ex:venue "ICML" ;
+    ex:year 2018 .
+
+ex:Federated_Representations_for_Computer_Vision a ex:Publication ;
+    rdfs:label "Federated Representations for Computer Vision"@en ;
+    ex:citations 130 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2022 .
+
+ex:Federated_Transformers_for_Operations_Research a ex:Publication ;
+    rdfs:label "Federated Transformers for Operations Research"@en ;
+    ex:citations 230 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2023 .
+
+ex:Graph_Based_Embeddings_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Graph-Based Embeddings for Machine Learning"@en ;
+    ex:citations 150 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2020 .
+
+ex:Graph_Based_Equilibria_for_Bioinformatics a ex:Publication ;
+    rdfs:label "Graph-Based Equilibria for Bioinformatics"@en ;
+    ex:citations 337 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2024 .
+
+ex:Graph_Based_Retrieval_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Graph-Based Retrieval for Information Retrieval"@en ;
+    ex:citations 247 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2019 .
+
+ex:Graph_Based_Transformers_for_Game_Theory a ex:Publication ;
+    rdfs:label "Graph-Based Transformers for Game Theory"@en ;
+    ex:citations 121 ;
+    ex:venue "ICML" ;
+    ex:year 2022 .
+
+ex:Interpretable_Embeddings_for_Algebraic_Geometry a ex:Publication ;
+    rdfs:label "Interpretable Embeddings for Algebraic Geometry"@en ;
+    ex:citations 129 ;
+    ex:venue "Econometrica" ;
+    ex:year 2016 .
+
+ex:Interpretable_Manifolds_for_Econometrics a ex:Publication ;
+    rdfs:label "Interpretable Manifolds for Econometrics"@en ;
+    ex:citations 138 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2026 .
+
+ex:Interpretable_Representations_for_Earth_Observation a ex:Publication ;
+    rdfs:label "Interpretable Representations for Earth Observation"@en ;
+    ex:citations 283 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2015 .
+
+ex:Linear_Algebra a ex:Course ;
+    rdfs:label "Linear Algebra"@en ;
+    ex:credits 8 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Mathematics .
+
+ex:Machine_Learning_Fundamentals a ex:Course ;
+    rdfs:label "Machine Learning Fundamentals"@en ;
+    ex:credits 6 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Informatics_and_Applied_Mathematics .
+
+ex:Microeconomics a ex:Course ;
+    rdfs:label "Microeconomics"@en ;
+    ex:credits 4 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Economic_Sciences .
+
+ex:Natural_Language_Processing a ex:Course,
+        ex:ResearchArea ;
+    rdfs:label "Natural Language Processing"@en ;
+    ex:credits 3 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Neural_Manifolds_for_Operations_Research a ex:Publication ;
+    rdfs:label "Neural Manifolds for Operations Research"@en ;
+    ex:citations 1 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2017 .
+
+ex:Neural_Retrieval_for_Econometrics a ex:Publication ;
+    rdfs:label "Neural Retrieval for Econometrics"@en ;
+    ex:citations 320 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2024 .
+
+ex:Probabilistic_Manifolds_for_Operations_Research a ex:Publication ;
+    rdfs:label "Probabilistic Manifolds for Operations Research"@en ;
+    ex:citations 385 ;
+    ex:venue "CVPR" ;
+    ex:year 2021 .
+
+ex:Probabilistic_Retrieval_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Probabilistic Retrieval for Financial Mathematics"@en ;
+    ex:citations 31 ;
+    ex:venue "Econometrica" ;
+    ex:year 2025 .
+
+ex:Probabilistic_Retrieval_for_Game_Theory a ex:Publication ;
+    rdfs:label "Probabilistic Retrieval for Game Theory"@en ;
+    ex:citations 367 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2020 .
+
+ex:Quantum_Computing a ex:ResearchArea ;
+    rdfs:label "Quantum Computing"@en .
+
+ex:Quantum_Computing_Basics a ex:Course ;
+    rdfs:label "Quantum Computing Basics"@en ;
+    ex:credits 6 ;
+    ex:level "Master" ;
+    ex:offeredBy ex:Faculty_of_Physics .
+
+ex:Robust_Equilibria_for_Financial_Mathematics a ex:Publication ;
+    rdfs:label "Robust Equilibria for Financial Mathematics"@en ;
+    ex:citations 384 ;
+    ex:venue "ISWC" ;
+    ex:year 2022 .
+
+ex:Robust_Equilibria_for_Operations_Research a ex:Publication ;
+    rdfs:label "Robust Equilibria for Operations Research"@en ;
+    ex:citations 259 ;
+    ex:venue "Econometrica" ;
+    ex:year 2021 .
+
+ex:Robust_Qubits_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Robust Qubits for Machine Learning"@en ;
+    ex:citations 26 ;
+    ex:venue "IEEE Access" ;
+    ex:year 2026 .
+
+ex:Robust_Segmentation_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Robust Segmentation for Machine Learning"@en ;
+    ex:citations 309 ;
+    ex:venue "Econometrica" ;
+    ex:year 2021 .
+
+ex:Scalable_Segmentation_for_Econometrics a ex:Publication ;
+    rdfs:label "Scalable Segmentation for Econometrics"@en ;
+    ex:citations 46 ;
+    ex:venue "ACL" ;
+    ex:year 2026 .
+
+ex:Scalable_Segmentation_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Scalable Segmentation for Natural Language Processing"@en ;
+    ex:citations 350 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2018 .
+
+ex:Scalable_Transformers_for_Earth_Observation a ex:Publication ;
+    rdfs:label "Scalable Transformers for Earth Observation"@en ;
+    ex:citations 359 ;
+    ex:venue "CVPR" ;
+    ex:year 2026 .
+
+ex:Software_Architecture a ex:Course ;
+    rdfs:label "Software Architecture"@en ;
+    ex:credits 6 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Sparse_Embeddings_for_Econometrics a ex:Publication ;
+    rdfs:label "Sparse Embeddings for Econometrics"@en ;
+    ex:citations 361 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2026 .
+
+ex:Sparse_Estimators_for_Bioinformatics a ex:Publication ;
+    rdfs:label "Sparse Estimators for Bioinformatics"@en ;
+    ex:citations 208 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2022 .
+
+ex:Sparse_Manifolds_for_Machine_Learning a ex:Publication ;
+    rdfs:label "Sparse Manifolds for Machine Learning"@en ;
+    ex:citations 93 ;
+    ex:venue "Econometrica" ;
+    ex:year 2022 .
+
+ex:Sparse_Qubits_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Sparse Qubits for Natural Language Processing"@en ;
+    ex:citations 325 ;
+    ex:venue "Econometrica" ;
+    ex:year 2021 .
+
+ex:Sparse_Retrieval_for_Bioinformatics a ex:Publication ;
+    rdfs:label "Sparse Retrieval for Bioinformatics"@en ;
+    ex:citations 277 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2015 .
+
+ex:Time_Series_Analysis a ex:Course ;
+    rdfs:label "Time Series Analysis"@en ;
+    ex:credits 6 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Economic_Sciences .
+
+ex:Adaptive_Estimators_for_Knowledge_Graphs a ex:Publication ;
+    rdfs:label "Adaptive Estimators for Knowledge Graphs"@en ;
+    ex:citations 370 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2018 .
+
+ex:Adaptive_Manifolds_for_Quantum_Computing a ex:Publication ;
+    rdfs:label "Adaptive Manifolds for Quantum Computing"@en ;
+    ex:citations 217 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2019 .
+
+ex:Adaptive_Manifolds_for_Software_Testing a ex:Publication ;
+    rdfs:label "Adaptive Manifolds for Software Testing"@en ;
+    ex:citations 214 ;
+    ex:venue "IEEE Access" ;
+    ex:year 2026 .
+
+ex:Adaptive_Retrieval_for_Algebraic_Geometry a ex:Publication ;
+    rdfs:label "Adaptive Retrieval for Algebraic Geometry"@en ;
+    ex:citations 282 ;
+    ex:venue "Econometrica" ;
+    ex:year 2020 .
+
+ex:Adaptive_Retrieval_for_Software_Testing a ex:Publication ;
+    rdfs:label "Adaptive Retrieval for Software Testing"@en ;
+    ex:citations 92 ;
+    ex:venue "CVPR" ;
+    ex:year 2022 .
+
+ex:Algebraic_Geometry a ex:ResearchArea ;
+    rdfs:label "Algebraic Geometry"@en .
+
+ex:Econometrics a ex:ResearchArea ;
+    rdfs:label "Econometrics"@en .
+
+ex:Efficient_Equilibria_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Efficient Equilibria for Natural Language Processing"@en ;
+    ex:citations 159 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2024 .
+
+ex:Efficient_Estimators_for_Algebraic_Geometry a ex:Publication ;
+    rdfs:label "Efficient Estimators for Algebraic Geometry"@en ;
+    ex:citations 319 ;
+    ex:venue "Econometrica" ;
+    ex:year 2019 .
+
+ex:Efficient_Manifolds_for_Game_Theory a ex:Publication ;
+    rdfs:label "Efficient Manifolds for Game Theory"@en ;
+    ex:citations 147 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2026 .
+
+ex:Efficient_Transformers_for_Knowledge_Graphs a ex:Publication ;
+    rdfs:label "Efficient Transformers for Knowledge Graphs"@en ;
+    ex:citations 58 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2022 .
+
+ex:Federated_Sheaves_for_Earth_Observation a ex:Publication ;
+    rdfs:label "Federated Sheaves for Earth Observation"@en ;
+    ex:citations 30 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2024 .
+
+ex:Graph_Based_Manifolds_for_Knowledge_Graphs a ex:Publication ;
+    rdfs:label "Graph-Based Manifolds for Knowledge Graphs"@en ;
+    ex:citations 382 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2024 .
+
+ex:Graph_Based_Segmentation_for_Game_Theory a ex:Publication ;
+    rdfs:label "Graph-Based Segmentation for Game Theory"@en ;
+    ex:citations 55 ;
+    ex:venue "Econometrica" ;
+    ex:year 2025 .
+
+ex:Interpretable_Estimators_for_Knowledge_Graphs a ex:Publication ;
+    rdfs:label "Interpretable Estimators for Knowledge Graphs"@en ;
+    ex:citations 230 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2015 .
+
+ex:Interpretable_Manifolds_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Interpretable Manifolds for Natural Language Processing"@en ;
+    ex:citations 135 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2021 .
+
+ex:Interpretable_Representations_for_Game_Theory a ex:Publication ;
+    rdfs:label "Interpretable Representations for Game Theory"@en ;
+    ex:citations 260 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2018 .
+
+ex:Interpretable_Sheaves_for_Software_Testing a ex:Publication ;
+    rdfs:label "Interpretable Sheaves for Software Testing"@en ;
+    ex:citations 259 ;
+    ex:venue "ICML" ;
+    ex:year 2020 .
+
+ex:Moscow_Campus a ex:Campus ;
+    rdfs:label "Moscow Campus"@en ;
+    ex:city "Moscow" .
+
+ex:Neural_Equilibria_for_Software_Testing a ex:Publication ;
+    rdfs:label "Neural Equilibria for Software Testing"@en ;
+    ex:citations 242 ;
+    ex:venue "Econometrica" ;
+    ex:year 2024 .
+
+ex:Neural_Equilibria_for_Topology a ex:Publication ;
+    rdfs:label "Neural Equilibria for Topology"@en ;
+    ex:citations 224 ;
+    ex:venue "CVPR" ;
+    ex:year 2017 .
+
+ex:Neural_Estimators_for_Computer_Vision a ex:Publication ;
+    rdfs:label "Neural Estimators for Computer Vision"@en ;
+    ex:citations 250 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2026 .
+
+ex:Neural_Segmentation_for_Quantum_Computing a ex:Publication ;
+    rdfs:label "Neural Segmentation for Quantum Computing"@en ;
+    ex:citations 137 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2015 .
+
+ex:Operations_Research a ex:ResearchArea ;
+    rdfs:label "Operations Research"@en .
+
+ex:Probabilistic_Transformers_for_Knowledge_Graphs a ex:Publication ;
+    rdfs:label "Probabilistic Transformers for Knowledge Graphs"@en ;
+    ex:citations 35 ;
+    ex:venue "ISWC" ;
+    ex:year 2024 .
+
+ex:Probabilistic_Transformers_for_Software_Testing a ex:Publication ;
+    rdfs:label "Probabilistic Transformers for Software Testing"@en ;
+    ex:citations 128 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2018 .
+
+ex:Robust_Qubits_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Robust Qubits for Information Retrieval"@en ;
+    ex:citations 139 ;
+    ex:venue "Journal of Algebra" ;
+    ex:year 2019 .
+
+ex:Robust_Qubits_for_Natural_Language_Processing a ex:Publication ;
+    rdfs:label "Robust Qubits for Natural Language Processing"@en ;
+    ex:citations 328 ;
+    ex:venue "ISWC" ;
+    ex:year 2025 .
+
+ex:Robust_Transformers_for_Econometrics a ex:Publication ;
+    rdfs:label "Robust Transformers for Econometrics"@en ;
+    ex:citations 390 ;
+    ex:venue "IEEE Access" ;
+    ex:year 2016 .
+
+ex:Scalable_Representations_for_Operations_Research a ex:Publication ;
+    rdfs:label "Scalable Representations for Operations Research"@en ;
+    ex:citations 383 ;
+    ex:venue "Remote Sensing" ;
+    ex:year 2019 .
+
+ex:Sparse_Estimators_for_Computer_Vision a ex:Publication ;
+    rdfs:label "Sparse Estimators for Computer Vision"@en ;
+    ex:citations 60 ;
+    ex:venue "Physical Review A" ;
+    ex:year 2016 .
+
+ex:Sparse_Representations_for_Computer_Vision a ex:Publication ;
+    rdfs:label "Sparse Representations for Computer Vision"@en ;
+    ex:citations 187 ;
+    ex:venue "IEEE Access" ;
+    ex:year 2017 .
+
+ex:Sparse_Representations_for_Information_Retrieval a ex:Publication ;
+    rdfs:label "Sparse Representations for Information Retrieval"@en ;
+    ex:citations 138 ;
+    ex:venue "Bioinformatics" ;
+    ex:year 2023 .
+
+ex:Sparse_Segmentation_for_Quantum_Computing a ex:Publication ;
+    rdfs:label "Sparse Segmentation for Quantum Computing"@en ;
+    ex:citations 42 ;
+    ex:venue "NeurIPS" ;
+    ex:year 2025 .
+
+ex:Campus a owl:Class .
+
+ex:Computer_Vision a ex:Course,
+        ex:ResearchArea ;
+    rdfs:label "Computer Vision"@en ;
+    ex:credits 3 ;
+    ex:level "Bachelor" ;
+    ex:offeredBy ex:Faculty_of_Computer_Science .
+
+ex:Department_of_Applied_Mathematics a ex:Department ;
+    rdfs:label "Department of Applied Mathematics"@en ;
+    ex:partOf ex:Faculty_of_Informatics_and_Applied_Mathematics .
+
+ex:Department_of_Geometry_and_Topology a ex:Department ;
+    rdfs:label "Department of Geometry and Topology"@en ;
+    ex:partOf ex:Faculty_of_Mathematics .
+
+ex:Faculty_of_Management a ex:Faculty ;
+    rdfs:label "Faculty of Management"@en ;
+    ex:locatedIn ex:Perm_Campus .
+
+ex:Faculty_of_Physics a ex:Faculty ;
+    rdfs:label "Faculty of Physics"@en ;
+    ex:locatedIn ex:Nizhny_Novgorod_Campus .
+
+ex:Person a owl:Class .
+
+ex:Software_Testing a ex:ResearchArea ;
+    rdfs:label "Software Testing"@en .
+
+ex:Department_of_Software_Engineering a ex:Department ;
+    rdfs:label "Department of Software Engineering"@en ;
+    ex:partOf ex:Faculty_of_Computer_Science .
+
+ex:Department_of_Business_Informatics a ex:Department ;
+    rdfs:label "Department of Business Informatics"@en ;
+    ex:partOf ex:Faculty_of_Management .
+
+ex:Department_of_Data_Analysis a ex:Department ;
+    rdfs:label "Department of Data Analysis"@en ;
+    ex:partOf ex:Faculty_of_Informatics_and_Applied_Mathematics .
+
+ex:Department_of_Theoretical_Computer_Science a ex:Department ;
+    rdfs:label "Department of Theoretical Computer Science"@en ;
+    ex:partOf ex:Faculty_of_Computer_Science .
+
+ex:Faculty a owl:Class .
+
+ex:Department_of_Algebra a ex:Department ;
+    rdfs:label "Department of Algebra"@en ;
+    ex:partOf ex:Faculty_of_Mathematics .
+
+ex:Department_of_Applied_Economics a ex:Department ;
+    rdfs:label "Department of Applied Economics"@en ;
+    ex:partOf ex:Faculty_of_Economic_Sciences .
+
+ex:Department_of_Big_Data_and_Information_Retrieval a ex:Department ;
+    rdfs:label "Department of Big Data and Information Retrieval"@en ;
+    ex:partOf ex:Faculty_of_Computer_Science .
+
+ex:Department_of_Quantum_Physics a ex:Department ;
+    rdfs:label "Department of Quantum Physics"@en ;
+    ex:partOf ex:Faculty_of_Physics .
+
+ex:Faculty_of_Economic_Sciences a ex:Faculty ;
+    rdfs:label "Faculty of Economic Sciences"@en ;
+    ex:locatedIn ex:Moscow_Campus .
+
+ex:Faculty_of_Informatics_and_Applied_Mathematics a ex:Faculty ;
+    rdfs:label "Faculty of Informatics and Applied Mathematics"@en ;
+    ex:locatedIn ex:Saint_Petersburg_Campus .
+
+ex:Faculty_of_Mathematics a ex:Faculty ;
+    rdfs:label "Faculty of Mathematics"@en ;
+    ex:locatedIn ex:Moscow_Campus .
+
+ex:Information_Retrieval a ex:ResearchArea ;
+    rdfs:label "Information Retrieval"@en .
+
+ex:Department_of_Econometrics a ex:Department ;
+    rdfs:label "Department of Econometrics"@en ;
+    ex:partOf ex:Faculty_of_Economic_Sciences .
+
+ex:Financial_Mathematics a ex:ResearchArea ;
+    rdfs:label "Financial Mathematics"@en .
+
+ex:Game_Theory a ex:ResearchArea ;
+    rdfs:label "Game Theory"@en .
+
+ex:SeniorLecturer a owl:Class ;
+    rdfs:subClassOf ex:Person .
+
+ex:AssociateProfessor a owl:Class ;
+    rdfs:subClassOf ex:Person .
+
+ex:Machine_Learning a ex:ResearchArea ;
+    rdfs:label "Machine Learning"@en .
+
+ex:Department a owl:Class .
+
+ex:Faculty_of_Computer_Science a ex:Faculty ;
+    rdfs:label "Faculty of Computer Science"@en ;
+    ex:locatedIn ex:Moscow_Campus .
+
+ex:ResearchArea a owl:Class .
+
+ex:PhDStudent a owl:Class ;
+    rdfs:subClassOf ex:Person .
+
+ex:Professor a owl:Class ;
+    rdfs:subClassOf ex:Person .
+
+ex:Course a owl:Class .
+
+ex:Publication a owl:Class .
+
